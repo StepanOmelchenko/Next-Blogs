@@ -1,0 +1,49 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Build outputs
+/.next
+/out
+/build
+/dist
+
+# Coverage
+/coverage
+
+# Environment files
+.env*
+!.env.example
+
+# IDE and OS files
+.DS_Store
+*.pem
+*.log
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Vercel
+.vercel
+
+# Snapshots
+__snapshots__
+
+# Package lock
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Ignore auto-generated files
+*.min.js
+*.min.css
+
+# Ignore specific project files
+.swc/
